@@ -1,4 +1,4 @@
-"""One exact Bitcoin closing price call.
+"""One exact Bitcoin closing price call for 7 December.
 
 The crash left thin weekend bids underneath.
 A break of the low can force liquidations.
